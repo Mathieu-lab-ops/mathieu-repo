@@ -1,7 +1,8 @@
 #### Usefull Commands
 
-## Connect to Server
+## Connect to Attacker, Server
 - ssh -p 2223 osboxes@127.0.0.1
+ssh -p 2223 student@127.0.0.1
 
 ## Copy keylogger
 - scp -P 2223 keylogger student@192.168.56.1:/home/student/server/server_data/keylog

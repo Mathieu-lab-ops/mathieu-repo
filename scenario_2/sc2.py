@@ -6,7 +6,6 @@ from time import sleep
 server_addr = "10.0.2.15"
 port = 8080
 
-original_rbp = 0x7ffff760aa70
 input_buffer_rbp_offset = 0x250 # The vulnerable buffer begins at rbp - 0x250
 input_buffer_prefix_len = 49
 

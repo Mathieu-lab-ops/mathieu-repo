@@ -1,0 +1,26 @@
+0x2d36: add esp, 0x50; pop rbp; ret
+0x356b: add esp, 8; pop rbx; pop rbp; ret
+0x2013: add esp, 8; ret
+0x2d35: add rsp, 0x50; pop rbp; ret
+0x356a: add rsp, 8; pop rbx; pop rbp; ret
+0x2012: add rsp, 8; ret
+0x2c5e: pop r12; pop r13; pop r14; pop r15; pop rbp; ret
+0x2823: pop r12; pop r14; pop r15; pop rbp; ret
+0x2c60: pop r13; pop r14; pop r15; pop rbp; ret
+0x2825: pop r14; pop r15; pop rbp; ret
+0x259a: pop r14; pop rbp; ret
+0x2827: pop r15; pop rbp; ret
+0x3589: pop rax; ret
+0x2c61: pop rbp; pop r14; pop r15; pop rbp; ret
+0x2553: pop rbp; ret
+0x2822: pop rbx; pop r12; pop r14; pop r15; pop rbp; ret
+0x2599: pop rbx; pop r14; pop rbp; ret
+0x356e: pop rbx; pop rbp; ret
+0x2828: pop rdi; pop rbp; ret
+0x3588: pop rdx; pop rax; ret
+0x2826: pop rsi; pop r15; pop rbp; ret
+0x259b: pop rsi; pop rbp; ret
+0x2c5f: pop rsp; pop r13; pop r14; pop r15; pop rbp; ret
+0x2824: pop rsp; pop r14; pop r15; pop rbp; ret
+0x2016: ret
+0x35bb: syscall
