@@ -25,3 +25,13 @@
 
 ## ROPChain
 - ROPgadget --binary server_sc2 --ropchain
+
+## Data Execution Prevention
+DEP blocks executing injected stack shellcode, the intended approach is a return-oriented programming (ROP) attack.
+
+## Problems
+- The ROP chain reached the server, but it is too large
+- The server limits requests to 1023 bytes
+- Cause repeated inc rax
+
+- Solution: pop rax , put 59

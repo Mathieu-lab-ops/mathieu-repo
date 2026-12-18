@@ -42,3 +42,19 @@
 ## Checks
 - readelf -h ./server_sc4
 -objdump -d ./server_sc4 | grep -A2 -B2 3597
+
+## Program independent execution
+- Offset stays the same, only base is different every time
+- code pointer is a value that stores the address of executable code, such as a function or instruction.
+- readelf -lW ./server_sc4
+
+## Find pie_base with best_base
+- nm -n ./server_sc4 | grep ' main$'
+    - 0000000000003690 T main
+- gdb ./server_sc4
+    - (gdb) p/x &main
+    - $1 = 0x555555557690
+
+- Best_base already has the offset in it
+- pointer & ~0xfff rounded out to pages 0x1000/0x2000 ...
+- Trial and error found that 0x3000 worked
